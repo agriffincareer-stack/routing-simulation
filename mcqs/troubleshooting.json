@@ -1,0 +1,131 @@
+{
+  "type": "mcq",
+  "title": "Troubleshooting",
+  "questions": [
+    {
+      "question": "A user can access internal resources but not external websites. Which setting should be checked FIRST?",
+      "choices": ["Subnet mask", "DNS server", "MAC address", "Cable type"],
+      "answer": 1
+    },
+    {
+      "question": "Which tool is BEST used to verify DNS name resolution?",
+      "choices": ["ping", "tracert", "nslookup", "netstat"],
+      "answer": 2
+    },
+    {
+      "question": "A workstation has a valid IP address but cannot reach the default gateway. What is the MOST likely cause?",
+      "choices": ["Incorrect DNS server", "VLAN mismatch", "Duplicate IP address", "Incorrect MTU"],
+      "answer": 1
+    },
+    {
+      "question": "Which symptom MOST commonly indicates a duplex mismatch?",
+      "choices": [
+        "No link light",
+        "Intermittent connectivity and slow performance",
+        "Complete loss of connectivity",
+        "DNS resolution failure"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "A user can ping an IP address but not a hostname. What is the MOST likely issue?",
+      "choices": ["Routing failure", "DNS misconfiguration", "Firewall blocking ICMP", "Bad cable"],
+      "answer": 1
+    },
+    {
+      "question": "Which command displays the path packets take to reach a destination?",
+      "choices": ["ping", "ipconfig", "tracert", "netstat"],
+      "answer": 2
+    },
+    {
+      "question": "A wireless client frequently disconnects. Which issue is MOST likely?",
+      "choices": [
+        "Incorrect subnet mask",
+        "Channel interference",
+        "Duplicate MAC address",
+        "Disabled DHCP"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which OSI layer should be checked FIRST when a link light is off?",
+      "choices": ["Physical", "Data Link", "Network", "Transport"],
+      "answer": 0
+    },
+    {
+      "question": "Which issue would cause slow network performance but not a total outage?",
+      "choices": [
+        "Incorrect default gateway",
+        "DNS failure",
+        "Bandwidth saturation",
+        "Disconnected cable"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "A client cannot obtain an IP address. Which service should be checked FIRST?",
+      "choices": ["DNS", "DHCP", "NTP", "SNMP"],
+      "answer": 1
+    },
+    {
+      "question": "Which tool displays active network connections on a system?",
+      "choices": ["tracert", "nslookup", "netstat", "ping"],
+      "answer": 2
+    },
+    {
+      "question": "Which issue is MOST likely if users experience high latency on a WAN link?",
+      "choices": ["MTU mismatch", "Bandwidth saturation", "Duplicate IP addresses", "Incorrect VLAN"],
+      "answer": 1
+    },
+    {
+      "question": "Which step of the troubleshooting methodology involves establishing a theory?",
+      "choices": [
+        "Identify the problem",
+        "Establish a theory of probable cause",
+        "Test the theory",
+        "Implement the solution"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which issue would MOST likely cause intermittent packet loss?",
+      "choices": ["Bad cable", "Incorrect DNS server", "Duplicate MAC address", "Disabled firewall"],
+      "answer": 0
+    },
+    {
+      "question": "Which tool can be used to verify whether a port is open on a remote system?",
+      "choices": ["ping", "telnet", "ipconfig", "arp"],
+      "answer": 1
+    },
+    {
+      "question": "Which symptom suggests a misconfigured default gateway?",
+      "choices": [
+        "Unable to reach local devices",
+        "Unable to reach remote networks",
+        "Slow DNS resolution",
+        "Intermittent wireless drops"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which problem would MOST likely be caused by a mismatched VLAN configuration?",
+      "choices": [
+        "DNS resolution failure",
+        "Inability to communicate with devices on the same switch",
+        "Slow throughput",
+        "Duplicate IP address warnings"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which action should be taken AFTER implementing a solution?",
+      "choices": [
+        "Identify the problem",
+        "Document findings and outcomes",
+        "Establish a theory",
+        "Test the theory"
+      ],
+      "answer": 1
+    }
+  ]
+}

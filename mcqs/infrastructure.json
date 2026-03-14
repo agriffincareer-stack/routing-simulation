@@ -1,0 +1,96 @@
+{
+  "type": "mcq",
+  "title": "Infrastructure",
+  "questions": [
+    {
+      "question": "Which cable type is MOST commonly used for Ethernet networks?",
+      "choices": ["Coaxial", "Fiber optic", "Twisted pair", "Serial"],
+      "answer": 2
+    },
+    {
+      "question": "Which connector is used with twisted pair Ethernet cables?",
+      "choices": ["RJ-11", "RJ-45", "SC", "LC"],
+      "answer": 1
+    },
+    {
+      "question": "Which wireless standard operates in both the 2.4 GHz and 5 GHz bands?",
+      "choices": ["802.11b", "802.11g", "802.11n", "802.11a"],
+      "answer": 2
+    },
+    {
+      "question": "Which device forwards traffic based on MAC addresses?",
+      "choices": ["Router", "Switch", "Firewall", "Load balancer"],
+      "answer": 1
+    },
+    {
+      "question": "What is the maximum recommended cable length for twisted pair Ethernet?",
+      "choices": ["55 meters", "100 meters", "185 meters", "500 meters"],
+      "answer": 1
+    },
+    {
+      "question": "Which type of fiber is BEST for long-distance connections?",
+      "choices": ["Multimode", "Single-mode", "Coaxial", "Twinax"],
+      "answer": 1
+    },
+    {
+      "question": "Which device is used to regenerate and forward signals between network segments?",
+      "choices": ["Router", "Switch", "Repeater", "Firewall"],
+      "answer": 2
+    },
+    {
+      "question": "Which WAN technology provides a dedicated, always-on connection?",
+      "choices": ["DSL", "Cable", "Leased line", "Satellite"],
+      "answer": 2
+    },
+    {
+      "question": "Which wireless security protocol is considered the MOST secure?",
+      "choices": ["WEP", "WPA", "WPA2", "WPA3"],
+      "answer": 3
+    },
+    {
+      "question": "Which antenna type radiates signal equally in all directions?",
+      "choices": ["Directional", "Yagi", "Omnidirectional", "Parabolic"],
+      "answer": 2
+    },
+    {
+      "question": "Which network device operates primarily at Layer 1 of the OSI model?",
+      "choices": ["Hub", "Switch", "Router", "Firewall"],
+      "answer": 0
+    },
+    {
+      "question": "Which connector type is commonly used with fiber optic cables in data centers?",
+      "choices": ["RJ-45", "BNC", "LC", "RJ-11"],
+      "answer": 2
+    },
+    {
+      "question": "Which topology connects all devices to a central point?",
+      "choices": ["Bus", "Ring", "Star", "Mesh"],
+      "answer": 2
+    },
+    {
+      "question": "Which device provides power to network devices over Ethernet?",
+      "choices": ["UPS", "PoE switch", "Patch panel", "Repeater"],
+      "answer": 1
+    },
+    {
+      "question": "Which type of cable is immune to electromagnetic interference?",
+      "choices": ["UTP", "STP", "Coaxial", "Fiber optic"],
+      "answer": 3
+    },
+    {
+      "question": "Which wireless frequency band offers more channels and less interference?",
+      "choices": ["900 MHz", "2.4 GHz", "5 GHz", "60 GHz"],
+      "answer": 2
+    },
+    {
+      "question": "Which device is commonly used to segment collision domains?",
+      "choices": ["Hub", "Switch", "Repeater", "Bridge"],
+      "answer": 1
+    },
+    {
+      "question": "Which infrastructure component is used to organize and terminate cabling?",
+      "choices": ["Firewall", "Patch panel", "Switch", "Router"],
+      "answer": 1
+    }
+  ]
+}

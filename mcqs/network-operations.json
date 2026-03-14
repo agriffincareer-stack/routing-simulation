@@ -1,0 +1,111 @@
+{
+  "type": "mcq",
+  "title": "Network Operations",
+  "questions": [
+    {
+      "question": "Which process ensures that network changes are reviewed, approved, and documented?",
+      "choices": ["Incident management", "Change management", "Risk management", "Asset management"],
+      "answer": 1
+    },
+    {
+      "question": "Which metric measures the time it takes for data to travel from source to destination?",
+      "choices": ["Throughput", "Bandwidth", "Latency", "Jitter"],
+      "answer": 2
+    },
+    {
+      "question": "What is the primary purpose of establishing a network baseline?",
+      "choices": [
+        "Encrypt network traffic",
+        "Compare current performance against normal operation",
+        "Document IP addressing",
+        "Identify security threats"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which tool is BEST used to test basic network connectivity?",
+      "choices": ["nslookup", "ping", "netstat", "tracert"],
+      "answer": 1
+    },
+    {
+      "question": "Which concept prioritizes critical network traffic?",
+      "choices": ["NAT", "VLAN", "QoS", "Load balancing"],
+      "answer": 2
+    },
+    {
+      "question": "What does MTTR stand for?",
+      "choices": [
+        "Mean time to repair",
+        "Maximum time to respond",
+        "Managed technical troubleshooting rate",
+        "Measured throughput transfer rate"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Which document outlines procedures for responding to a network outage?",
+      "choices": ["Topology diagram", "Incident response plan", "Change request", "Network baseline"],
+      "answer": 1
+    },
+    {
+      "question": "Which maintenance activity is performed to prevent future failures?",
+      "choices": ["Corrective", "Reactive", "Preventive", "Emergency"],
+      "answer": 2
+    },
+    {
+      "question": "Which protocol is commonly used for centralized logging?",
+      "choices": ["SNMP", "Syslog", "FTP", "SMTP"],
+      "answer": 1
+    },
+    {
+      "question": "What is the primary benefit of network redundancy?",
+      "choices": [
+        "Increased security",
+        "Reduced configuration complexity",
+        "Improved availability",
+        "Lower latency"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Which metric measures variation in packet delay?",
+      "choices": ["Latency", "Throughput", "Jitter", "Bandwidth"],
+      "answer": 2
+    },
+    {
+      "question": "Which network operation task involves monitoring devices for failures?",
+      "choices": ["Provisioning", "Auditing", "Monitoring", "Decommissioning"],
+      "answer": 2
+    },
+    {
+      "question": "Which protocol is used to securely transfer files over a network?",
+      "choices": ["FTP", "TFTP", "SFTP", "SNMP"],
+      "answer": 2
+    },
+    {
+      "question": "Which metric reflects the amount of data successfully transmitted over time?",
+      "choices": ["Bandwidth", "Latency", "Throughput", "Jitter"],
+      "answer": 2
+    },
+    {
+      "question": "Which document details the physical and logical layout of a network?",
+      "choices": ["Change log", "Topology diagram", "Incident report", "Baseline report"],
+      "answer": 1
+    },
+    {
+      "question": "Which task ensures configurations are consistent across devices?",
+      "choices": ["Change management", "Configuration management", "Incident response", "Risk assessment"],
+      "answer": 1
+    },
+    {
+      "question": "Which operation focuses on restoring services after an outage?",
+      "choices": ["Preventive maintenance", "Incident response", "Change control", "Provisioning"],
+      "answer": 1
+    },
+    {
+      "question": "Which process tracks network hardware and software assets?",
+      "choices": ["Asset management", "Change management", "Risk management", "Incident response"],
+      "answer": 0
+    }
+  ]
+}

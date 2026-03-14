@@ -1,0 +1,23 @@
+{
+  "type": "pbq",
+  "pbqType": "routing",
+  "prompt": "Fix the routing between the networks.",
+  "routes": [
+    { "id": "r1", "label": "10.0.0.0/24 via 192.168.1.1" },
+    { "id": "r2", "label": "0.0.0.0/0 via 192.168.1.254" }
+  ],
+  "routers": [
+    {
+      "id": "R1",
+      "name": "Router 1",
+      "interfaces": [
+        { "id": "g0", "label": "G0/0" },
+        { "id": "g1", "label": "G0/1" }
+      ]
+    }
+  ],
+  "answers": {
+    "R1-g0": "r1",
+    "R1-g1": "r2"
+  }
+}

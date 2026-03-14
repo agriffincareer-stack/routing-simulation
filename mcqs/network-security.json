@@ -1,0 +1,101 @@
+{
+  "type": "mcq",
+  "title": "Network Security",
+  "questions": [
+    {
+      "question": "Which security principle ensures users have only the permissions necessary to perform their job?",
+      "choices": ["Defense in depth", "Least privilege", "Separation of duties", "Implicit deny"],
+      "answer": 1
+    },
+    {
+      "question": "Which device is used to enforce security policies by filtering network traffic?",
+      "choices": ["Switch", "Router", "Firewall", "Load balancer"],
+      "answer": 2
+    },
+    {
+      "question": "What type of attack attempts to overwhelm a system with excessive traffic?",
+      "choices": ["Phishing", "Man-in-the-middle", "Denial of Service", "SQL injection"],
+      "answer": 2
+    },
+    {
+      "question": "Which protocol provides encrypted remote administrative access?",
+      "choices": ["Telnet", "FTP", "SSH", "SNMP"],
+      "answer": 2
+    },
+    {
+      "question": "What is the PRIMARY purpose of network segmentation?",
+      "choices": [
+        "Increase bandwidth",
+        "Improve security and reduce broadcast traffic",
+        "Simplify routing tables",
+        "Eliminate the need for firewalls"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which technology allows secure communication over an untrusted network?",
+      "choices": ["NAT", "VPN", "VLAN", "QoS"],
+      "answer": 1
+    },
+    {
+      "question": "Which authentication factor represents something you are?",
+      "choices": ["Password", "Smart card", "Fingerprint", "PIN"],
+      "answer": 2
+    },
+    {
+      "question": "Which type of firewall tracks the state of active connections?",
+      "choices": ["Packet-filtering", "Stateless", "Stateful", "Proxy"],
+      "answer": 2
+    },
+    {
+      "question": "Which attack involves redirecting users to a malicious website by corrupting DNS data?",
+      "choices": ["ARP spoofing", "DNS poisoning", "Replay attack", "Brute force"],
+      "answer": 1
+    },
+    {
+      "question": "Which security control type is a warning banner considered?",
+      "choices": ["Preventive", "Detective", "Corrective", "Deterrent"],
+      "answer": 3
+    },
+    {
+      "question": "Which protocol is commonly used to securely access a web application?",
+      "choices": ["HTTP", "HTTPS", "FTP", "Telnet"],
+      "answer": 1
+    },
+    {
+      "question": "Which attack captures and alters traffic between two communicating parties?",
+      "choices": ["DoS", "Man-in-the-middle", "Phishing", "Brute force"],
+      "answer": 1
+    },
+    {
+      "question": "Which security mechanism uses two different authentication methods?",
+      "choices": ["Single sign-on", "Multi-factor authentication", "Biometric authentication", "Role-based access"],
+      "answer": 1
+    },
+    {
+      "question": "Which protocol is commonly used to securely transfer files?",
+      "choices": ["FTP", "TFTP", "SFTP", "SMTP"],
+      "answer": 2
+    },
+    {
+      "question": "Which wireless security protocol is considered obsolete and insecure?",
+      "choices": ["WPA3", "WPA2", "WPA", "WEP"],
+      "answer": 3
+    },
+    {
+      "question": "Which type of malware disguises itself as legitimate software?",
+      "choices": ["Worm", "Trojan", "Ransomware", "Spyware"],
+      "answer": 1
+    },
+    {
+      "question": "Which control is used to identify malicious activity on a network?",
+      "choices": ["Firewall", "IDS", "NAT", "VPN"],
+      "answer": 1
+    },
+    {
+      "question": "Which attack exploits trust relationships between network devices?",
+      "choices": ["ARP spoofing", "Phishing", "DoS", "Dictionary attack"],
+      "answer": 0
+    }
+  ]
+}

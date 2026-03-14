@@ -1,0 +1,28 @@
+{
+  "type": "pbq",
+  "pbqType": "troubleshooting",
+  "title": "Website Access Failure – DNS Root Cause",
+  "prompt": "A user reports they cannot access websites by name (e.g., google.com). The workstation can successfully ping its default gateway and can ping 8.8.8.8, but name-based resolution fails.",
+  "issues": [
+    { "id": "dns-misconfig", "label": "DNS misconfiguration" },
+    { "id": "dns-down", "label": "DNS server unreachable" },
+    { "id": "wrong-gateway", "label": "Incorrect default gateway" },
+    { "id": "firewall-block", "label": "Firewall blocking DNS" },
+    { "id": "bad-cable", "label": "Faulty Ethernet cable" },
+    { "id": "proxy-failure", "label": "Proxy server failure" },
+    { "id": "isp-outage", "label": "ISP outage" },
+    { "id": "wrong-dns", "label": "Incorrect DNS server configured" }
+  ],
+  "zones": [
+    { "id": "root-cause", "label": "Most Likely Root Cause" },
+    { "id": "osi-layer", "label": "OSI Layer Affected" },
+    { "id": "best-tool", "label": "Best Diagnostic Tool" },
+    { "id": "corrective-action", "label": "Best Corrective Action" }
+  ],
+  "answers": {
+    "root-cause": ["dns-misconfig", "wrong-dns", "dns-down"],
+    "osi-layer": ["application"],
+    "best-tool": ["nslookup", "dig"],
+    "corrective-action": ["set-correct-dns", "restart-dns-client"]
+  }
+}

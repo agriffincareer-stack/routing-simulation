@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Network+ Practice Engine</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div id="app">
+    <h1>Network+ Practice Engine</h1>
+
+    <label for="mode-select">Select Question Set</label>
+   <select id="mode-select">
+  <option value="">-- Choose --</option>
+
+  <!-- PBQs -->
+  <option value="pbqs/subnetting.json">Subnetting PBQ</option>
+  <option value="pbqs/vlan.json">VLAN PBQ</option>
+  <option value="pbqs/routing.json">Routing PBQ</option>
+  <option value="pbqs/troubleshooting.json">Troubleshooting PBQ</option>
+
+  <!-- MCQs -->
+  <option value="mcqs/networking-concepts.json">MCQs – Networking Concepts</option>
+  <option value="mcqs/infrastructure.json">MCQs – Infrastructure</option>
+  <option value="mcqs/network-operations.json">MCQs – Network Operations</option>
+  <option value="mcqs/network-security.json">MCQs – Network Security</option>
+  <option value="mcqs/troubleshooting.json">MCQs – Troubleshooting</option>
+
+  <option value="FULL_EXAM">Full Network+ Exam (MCQs)</option>
+</select>
+
+
+
+    <h2 id="question-title"></h2>
+    <div id="scenario"></div>
+
+    <form id="question-form"></form>
+
+    <button id="submit-btn">Submit</button>
+    <div id="results"></div>
+  </div>
+
+  <script src="engine.js"></script>
+</body>
+</html>

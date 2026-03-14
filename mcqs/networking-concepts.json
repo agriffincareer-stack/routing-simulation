@@ -1,0 +1,126 @@
+{
+  "type": "mcq",
+  "title": "Networking Concepts",
+  "questions": [
+    {
+      "question": "Which protocol is responsible for assigning IP addresses automatically?",
+      "choices": ["DNS", "DHCP", "ARP", "ICMP"],
+      "answer": 1
+    },
+    {
+      "question": "Which OSI layer is responsible for routing packets?",
+      "choices": ["Transport", "Network", "Session", "Data Link"],
+      "answer": 1
+    },
+    {
+      "question": "What is the purpose of a default gateway?",
+      "choices": [
+        "Provide DNS resolution",
+        "Route traffic to remote networks",
+        "Assign IP addresses",
+        "Filter network traffic"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which protocol resolves IP addresses to MAC addresses?",
+      "choices": ["DNS", "DHCP", "ARP", "ICMP"],
+      "answer": 2
+    },
+    {
+      "question": "Which address type delivers traffic to all devices on a local network?",
+      "choices": ["Unicast", "Multicast", "Anycast", "Broadcast"],
+      "answer": 3
+    },
+    {
+      "question": "Which protocol is used for error reporting and diagnostics?",
+      "choices": ["TCP", "UDP", "ICMP", "ARP"],
+      "answer": 2
+    },
+    {
+      "question": "Which IPv6 address type is automatically assigned and not routable beyond the local network?",
+      "choices": ["Global unicast", "Multicast", "Link-local", "Loopback"],
+      "answer": 2
+    },
+    {
+      "question": "Which protocol uses port 443 by default?",
+      "choices": ["HTTP", "HTTPS", "FTP", "SSH"],
+      "answer": 1
+    },
+    {
+      "question": "Which value in CIDR notation represents the network portion of an address?",
+      "choices": [
+        "The dotted decimal mask",
+        "The number after the slash",
+        "The host identifier",
+        "The default gateway"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "How many usable host addresses are available in a /30 subnet?",
+      "choices": ["1", "2", "6", "14"],
+      "answer": 1
+    },
+    {
+      "question": "Which protocol is connectionless?",
+      "choices": ["TCP", "UDP", "HTTPS", "FTP"],
+      "answer": 1
+    },
+    {
+      "question": "What does TTL prevent in IP networking?",
+      "choices": [
+        "Packet duplication",
+        "Routing loops",
+        "Unauthorized access",
+        "IP conflicts"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which protocol is used to synchronize time across network devices?",
+      "choices": ["SNMP", "NTP", "DNS", "LDAP"],
+      "answer": 1
+    },
+    {
+      "question": "Which address range is defined as private in IPv4?",
+      "choices": [
+        "11.0.0.0/8",
+        "172.16.0.0/12",
+        "192.0.2.0/24",
+        "224.0.0.0/4"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which protocol is used to automatically assign IPv6 addresses without DHCP?",
+      "choices": ["DHCPv6", "SLAAC", "ARP", "NDP"],
+      "answer": 1
+    },
+    {
+      "question": "Which OSI layer is responsible for segmentation and reassembly?",
+      "choices": ["Session", "Transport", "Network", "Data Link"],
+      "answer": 1
+    },
+    {
+      "question": "Which addressing method sends traffic to the nearest destination?",
+      "choices": ["Broadcast", "Multicast", "Anycast", "Unicast"],
+      "answer": 2
+    },
+    {
+      "question": "Which protocol replaces ARP functionality in IPv6?",
+      "choices": ["ICMPv6", "NDP", "DHCPv6", "RIPng"],
+      "answer": 1
+    },
+    {
+      "question": "Which value represents the number of usable hosts in a /29 subnet?",
+      "choices": ["4", "6", "8", "14"],
+      "answer": 1
+    },
+    {
+      "question": "Which protocol uses a three-way handshake?",
+      "choices": ["UDP", "ICMP", "TCP", "IP"],
+      "answer": 2
+    }
+  ]
+}

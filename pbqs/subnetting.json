@@ -1,0 +1,32 @@
+{
+  "type": "pbq",
+  "pbqType": "subnetting",
+  "prompt": "Drag each value into the correct subnetting category for 192.168.10.0/26",
+  "items": [
+    { "id": "cidr", "label": "/26" },
+    { "id": "mask", "label": "255.255.255.192" },
+    { "id": "hosts", "label": "62" },
+    { "id": "network", "label": "192.168.10.0" },
+    { "id": "broadcast", "label": "192.168.10.63" },
+    { "id": "first", "label": "192.168.10.1" },
+    { "id": "last", "label": "192.168.10.62" }
+  ],
+  "zones": [
+    { "id": "z-cidr", "label": "CIDR Prefix" },
+    { "id": "z-mask", "label": "Subnet Mask" },
+    { "id": "z-hosts", "label": "Usable Hosts" },
+    { "id": "z-network", "label": "Network ID" },
+    { "id": "z-broadcast", "label": "Broadcast Address" },
+    { "id": "z-first", "label": "First Usable IP" },
+    { "id": "z-last", "label": "Last Usable IP" }
+  ],
+  "answers": {
+    "z-cidr": "cidr",
+    "z-mask": "mask",
+    "z-hosts": "hosts",
+    "z-network": "network",
+    "z-broadcast": "broadcast",
+    "z-first": "first",
+    "z-last": "last"
+  }
+}

@@ -1,0 +1,146 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+}
+
+#app {
+  max-width: 800px;
+  margin: 40px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+}
+
+button {
+  margin-top: 20px;
+  padding: 10px 20px;
+}
+
+#results {
+  margin-top: 20px;
+  font-weight: bold;
+}
+.pbq-item {
+  padding: 10px;
+  margin: 6px;
+  background: #222;
+  color: #fff;
+  border-radius: 6px;
+  cursor: grab;
+  width: fit-content;
+}
+
+.pbq-item.dragging {
+  opacity: 0.5;
+}
+
+.pbq-zone {
+  border: 2px dashed #666;
+  padding: 15px;
+  min-height: 60px;
+  margin: 10px 0;
+  border-radius: 6px;
+}
+
+.pbq-zone.hovered {
+  border-color: #00ffcc;
+  background: rgba(0,255,204,0.1);
+}
+#pbq-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+#pbq-item-bank {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 10px;
+  border: 1px solid #444;
+}
+
+#pbq-zones {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.pbq-item {
+  padding: 10px;
+  margin: 6px;
+  background: #222;
+  color: #fff;
+  border-radius: 6px;
+  cursor: grab;
+  width: fit-content;
+}
+
+.pbq-item.dragging {
+  opacity: 0.5;
+}
+
+.pbq-zone {
+  border: 2px dashed #666;
+  padding: 15px;
+  min-height: 60px;
+  margin: 10px 0;
+  border-radius: 6px;
+}
+
+.pbq-zone.hovered {
+  border-color: #00ffcc;
+  background: rgba(0,255,204,0.1);
+}
+
+#pbq-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+#pbq-item-bank {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 10px;
+  border: 1px solid #444;
+}
+
+#pbq-zones {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.pbq-zone {
+  border: 2px dashed #666;
+  padding: 15px;
+  min-height: 60px;
+  margin: 10px 0;
+  border-radius: 6px;
+}
+
+.pbq-zone.hovered {
+  border-color: #00ffcc;
+  background: rgba(0,255,204,0.1);
+}
+
+.pbq-item {
+  padding: 10px;
+  margin: 6px;
+  background: #222;
+  color: #fff;
+  border-radius: 6px;
+  cursor: grab;
+  width: fit-content;
+}

@@ -1,0 +1,38 @@
+{
+  "type": "pbq",
+  "pbqType": "vlan",
+  "prompt": "Configure VLANs, access ports, and trunks correctly between two switches.",
+  "vlans": [
+    { "id": 10, "name": "Sales" },
+    { "id": 20, "name": "IT" }
+  ],
+  "switches": [
+    {
+      "id": "sw1",
+      "name": "Switch 1",
+      "ports": [
+        { "id": "p1", "label": "Fa0/1", "mode": "access" },
+        { "id": "p2", "label": "Fa0/2", "mode": "access" },
+        { "id": "p24", "label": "Fa0/24", "mode": "trunk", "nativeVlan": 10, "allowedVlans": [10, 20] }
+      ]
+    },
+    {
+      "id": "sw2",
+      "name": "Switch 2",
+      "ports": [
+        { "id": "p1", "label": "Fa0/1", "mode": "access" },
+        { "id": "p2", "label": "Fa0/2", "mode": "access" },
+        { "id": "p24", "label": "Fa0/24", "mode": "trunk", "nativeVlan": 10, "allowedVlans": [10, 20] }
+      ]
+    }
+  ],
+  "links": [
+    { "from": "sw1-p24", "to": "sw2-p24" }
+  ],
+  "answers": {
+    "sw1-p1": ["vlan-10"],
+    "sw1-p2": ["vlan-20"],
+    "sw2-p1": ["vlan-10"],
+    "sw2-p2": ["vlan-20"]
+  }
+}
